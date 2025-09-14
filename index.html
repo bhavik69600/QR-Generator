@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- QRCode.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    
+    <div class="container">
+        <h1>QR Code Generator</h1>
+        <input type="text" id="url-input" placeholder="Enter any text or URL" />
+        <button id="generate-btn">Generate QR Code</button>
+        <div id="qrcode"></div>
+        <br>
+        <button id="download-btn" disabled>Download QR Code</button>
+    </div>
+
+    <!-- Popup Modal -->
+    <div id="popup-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-popup" class="close">&times;</span>
+            <h2>Welcome to QR Code Generator</h2>
+            <p>Generate QR codes for any text or URL </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
